@@ -2,7 +2,7 @@ const LANG = window.APP_LANG || "en";
 
 // 部署完 worker/ 底下的 Cloudflare Worker 後，把印出來的網址貼在這裡。
 // 沒填之前，手動刷新按鈕會直接顯示「尚未設定」，不會亂打 request。
-const REFRESH_ENDPOINT = "https://skyevent.adam105195.workers.dev";
+const REFRESH_ENDPOINT = "https://skyevent.skydata.workers.dev";
  // 例如 "https://sky-refresh-trigger.your-subdomain.workers.dev"
 
 // 字幕 CORS 代理：直接用同一個 worker 的 /api/subtitle-proxy 路由，取代 corsproxy.io。
