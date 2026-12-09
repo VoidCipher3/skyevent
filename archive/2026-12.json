@@ -3242,6 +3242,8 @@
       "global_mainstreet",
       "global_merchandise_live",
       "global_musicshop_sale",
+      "global_nature_geyser",
+      "global_newyear_firework_interval",
       "global_office_shop",
       "global_pc_launch",
       "global_pearl",
@@ -3259,6 +3261,7 @@
       "halloween_bossfight_audience_timer",
       "hub_clocktower",
       "mainstreet_cycle_day_B",
+      "mainstreet_cycle_morning_B",
       "mainstreet_cycle_night_B",
       "mainstreet_cycle_sunset_B",
       "musicshop_weekly_rotation_01",
@@ -3484,6 +3487,8 @@
       "quest_sunset_yeti_race",
       "quest_tgc_office_jenova",
       "radiance_event_dye_exchange_02",
+      "radiant_darkstone_despawn",
+      "radiant_darkstone_despawn_warning",
       "radiant_darkstone_enable",
       "radiant_darkstone_spawn",
       "rain_darkstone_0",
@@ -3656,6 +3661,7 @@
       "spiritshopitem_ap06unlock_fetch_rain",
       "spiritshopitem_ap06unlock_fetch_sunset",
       "stormy_dusk",
+      "sunset_colosseum_firework_interval",
       "sunset_village_fishing",
       "sunset_village_spell_shop",
       "te_ep_1",
@@ -3705,7 +3711,7 @@
       "wildlifepark_cycle_sunset",
       "wing_buff_conversion_period"
     ],
-    "total": 815,
-    "active_count": 603
+    "total": 828,
+    "active_count": 605
   }
 }

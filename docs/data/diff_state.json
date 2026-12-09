@@ -557,8 +557,8 @@
           "cn": "te_ep_2",
           "en": "te_ep_2"
         },
-        "start": "2026-12-09 23:05:00",
-        "end": "2026-12-09 23:20:00",
+        "start": "2026-12-09 23:25:00",
+        "end": "2026-12-09 23:40:00",
         "duration_label": 15
       },
       "quest_ap25_fetch_03": {
@@ -697,8 +697,8 @@
           "cn": "halloween_bossfight_audience_timer",
           "en": "halloween_bossfight_audience_timer"
         },
-        "start": "2026-12-09 23:20:00",
-        "end": "2026-12-09 23:20:00",
+        "start": "2026-12-09 23:40:00",
+        "end": "2026-12-09 23:40:00",
         "duration_label": 0
       },
       "quest_ap30_fetch_01": {
@@ -717,8 +717,8 @@
           "cn": "every_other_minute",
           "en": "every_other_minute"
         },
-        "start": "2026-12-09 23:18:00",
-        "end": "2026-12-09 23:19:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:31:00",
         "duration_label": 1
       },
       "spiritshopitem_ap06unlock_ap20_fetch_02": {
@@ -1037,8 +1037,8 @@
           "cn": "ap18_ritual_04_audience_lobby",
           "en": "ap18_ritual_04_audience_lobby"
         },
-        "start": "2026-12-09 23:23:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:38:00",
+        "end": "2026-12-09 23:45:00",
         "duration_label": 7
       },
       "spiritshopitem_ap06unlock_ap20_fetch_01": {
@@ -1137,8 +1137,8 @@
           "cn": "skyfest_fireworks_show_act1",
           "en": "skyfest_fireworks_show_act1"
         },
-        "start": "2026-12-09 23:22:00",
-        "end": "2026-12-09 23:25:00",
+        "start": "2026-12-10 00:22:00",
+        "end": "2026-12-10 00:25:00",
         "duration_label": 3
       },
       "spiritshopitem_ap06unlock_ap22_fetch_01": {
@@ -1167,8 +1167,8 @@
           "cn": "snake_random_rail",
           "en": "snake_random_rail"
         },
-        "start": "2026-12-09 23:18:00",
-        "end": "2026-12-09 23:24:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:36:00",
         "duration_label": 6
       },
       "ap18_ritual_timer_15": {
@@ -1177,8 +1177,8 @@
           "cn": "ap18_ritual_timer_15",
           "en": "ap18_ritual_timer_15"
         },
-        "start": "2026-12-09 23:15:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:45:00",
         "duration_label": 15
       },
       "quest_ap22_miniShop_01": {
@@ -1497,8 +1497,8 @@
           "cn": "fetch_manta_fertilizer_01",
           "en": "fetch_manta_fertilizer_01"
         },
-        "start": "2026-12-09 23:20:00",
-        "end": "2026-12-09 23:22:00",
+        "start": "2026-12-09 23:32:00",
+        "end": "2026-12-09 23:34:00",
         "duration_label": 2
       },
       "wildlifepark_cycle_day": {
@@ -1507,8 +1507,8 @@
           "cn": "wildlifepark_cycle_day",
           "en": "wildlifepark_cycle_day"
         },
-        "start": "2026-12-09 23:27:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:39:00",
+        "end": "2026-12-09 23:42:00",
         "duration_label": 3
       },
       "global_fashion_dreamscape_remain": {
@@ -1667,8 +1667,8 @@
           "cn": "aurora_minigame_vote_rotation",
           "en": "aurora_minigame_vote_rotation"
         },
-        "start": "2026-12-09 23:18:00",
-        "end": "2026-12-09 23:20:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:32:00",
         "duration_label": 2
       },
       "visiting_vendor_questap15": {
@@ -1827,8 +1827,8 @@
           "cn": "halloween_bossfight_audience_game",
           "en": "halloween_bossfight_audience_game"
         },
-        "start": "2026-12-09 23:10:00",
-        "end": "2026-12-09 23:19:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:39:00",
         "duration_label": 9
       },
       "collectible_hesitate": {
@@ -1897,8 +1897,8 @@
           "cn": "visiting_vendor_ap22_miniquest_house",
           "en": "visiting_vendor_ap22_miniquest_house"
         },
-        "start": "2026-12-08 23:19:00",
-        "end": "2026-12-09 23:19:00",
+        "start": "2026-12-08 23:31:00",
+        "end": "2026-12-09 23:31:00",
         "duration_label": 1440
       },
       "social_feed_prompt_wonderland_welcome": {
@@ -2387,8 +2387,8 @@
           "cn": "season_21_deersummon",
           "en": "season_21_deersummon"
         },
-        "start": "2026-12-09 23:00:00",
-        "end": "2026-12-09 23:25:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:55:00",
         "duration_label": 25
       },
       "quest_ap32_fetch_05": {
@@ -2437,8 +2437,8 @@
           "cn": "te_ep_4",
           "en": "te_ep_4"
         },
-        "start": "2026-12-09 23:15:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:35:00",
+        "end": "2026-12-09 23:50:00",
         "duration_label": 15
       },
       "visiting_vendor_questap21": {
@@ -2507,8 +2507,8 @@
           "cn": "snake_coin",
           "en": "snake_coin"
         },
-        "start": "2026-12-09 23:18:00",
-        "end": "2026-12-09 23:19:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:31:00",
         "duration_label": 1
       },
       "quest_ap22_fetch_03": {
@@ -2657,8 +2657,8 @@
           "cn": "feast_teatable_rotation",
           "en": "feast_teatable_rotation"
         },
-        "start": "2026-12-09 23:18:00",
-        "end": "2026-12-09 23:24:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:36:00",
         "duration_label": 6
       },
       "quest_ap22_miniShop_02": {
@@ -2797,8 +2797,8 @@
           "cn": "ap18_ritual_03_audience_lobby",
           "en": "ap18_ritual_03_audience_lobby"
         },
-        "start": "2026-12-09 23:23:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:38:00",
+        "end": "2026-12-09 23:45:00",
         "duration_label": 7
       },
       "spiritshopitem_ap06unlock_ap19_fetch_03": {
@@ -2917,8 +2917,8 @@
           "cn": "wildlifepark_cycle_morning",
           "en": "wildlifepark_cycle_morning"
         },
-        "start": "2026-12-09 23:24:00",
-        "end": "2026-12-09 23:26:00",
+        "start": "2026-12-09 23:36:00",
+        "end": "2026-12-09 23:38:00",
         "duration_label": 2
       },
       "quest_ap18_fetch_02": {
@@ -3127,8 +3127,8 @@
           "cn": "ap18_ritual_05_audience_lobby",
           "en": "ap18_ritual_05_audience_lobby"
         },
-        "start": "2026-12-09 23:23:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:38:00",
+        "end": "2026-12-09 23:45:00",
         "duration_label": 7
       },
       "quest_ap32_fetch_04": {
@@ -3237,8 +3237,8 @@
           "cn": "wildlifepark_cycle_not_night_hint",
           "en": "wildlifepark_cycle_not_night_hint"
         },
-        "start": "2026-12-09 23:12:00",
-        "end": "2026-12-09 23:20:00",
+        "start": "2026-12-09 23:24:00",
+        "end": "2026-12-09 23:32:00",
         "duration_label": 8
       },
       "quest_cafe_serving": {
@@ -3297,8 +3297,8 @@
           "cn": "visiting_vendor_ap22_miniquest_shop",
           "en": "visiting_vendor_ap22_miniquest_shop"
         },
-        "start": "2026-12-08 23:19:00",
-        "end": "2026-12-09 23:19:00",
+        "start": "2026-12-08 23:31:00",
+        "end": "2026-12-09 23:31:00",
         "duration_label": 1440
       },
       "quest_ap32_fetch_02": {
@@ -3331,6 +3331,16 @@
         "end": null,
         "duration_label": 99999999
       },
+      "mainstreet_cycle_morning_B": {
+        "label": {
+          "tw": "mainstreet_cycle_morning_B",
+          "cn": "mainstreet_cycle_morning_B",
+          "en": "mainstreet_cycle_morning_B"
+        },
+        "start": "2026-12-10 00:00:00",
+        "end": "2026-12-10 00:10:00",
+        "duration_label": 10
+      },
       "spiritshopitem_ap06unlock_ap14_fetch_04": {
         "label": {
           "tw": "spiritshopitem_ap06unlock_ap14_fetch_04",
@@ -3347,8 +3357,8 @@
           "cn": "te_ep_3",
           "en": "te_ep_3"
         },
-        "start": "2026-12-09 23:10:00",
-        "end": "2026-12-09 23:25:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:45:00",
         "duration_label": 15
       },
       "quest_ap28_fetch_07_bells": {
@@ -3407,8 +3417,8 @@
           "cn": "wildlifepark_cycle_overcast_night",
           "en": "wildlifepark_cycle_overcast_night"
         },
-        "start": "2026-12-09 23:20:00",
-        "end": "2026-12-09 23:21:00",
+        "start": "2026-12-09 23:32:00",
+        "end": "2026-12-09 23:33:00",
         "duration_label": 1
       },
       "collectible_love": {
@@ -3457,8 +3467,8 @@
           "cn": "visiting_vendor_ap22_miniquest_social",
           "en": "visiting_vendor_ap22_miniquest_social"
         },
-        "start": "2026-12-08 23:19:00",
-        "end": "2026-12-09 23:19:00",
+        "start": "2026-12-08 23:31:00",
+        "end": "2026-12-09 23:31:00",
         "duration_label": 1440
       },
       "quest_ap26_fetch_02": {
@@ -3611,6 +3621,16 @@
         "end": null,
         "duration_label": 99999999
       },
+      "radiant_darkstone_despawn": {
+        "label": {
+          "tw": "radiant_darkstone_despawn",
+          "cn": "radiant_darkstone_despawn",
+          "en": "radiant_darkstone_despawn"
+        },
+        "start": "2026-12-09 23:59:00",
+        "end": "2026-12-10 00:00:00",
+        "duration_label": 1
+      },
       "quest_ap19_fetch_04": {
         "label": {
           "tw": "quest_ap19_fetch_04",
@@ -3707,8 +3727,8 @@
           "cn": "wildlifepark_cycle_overcast_day",
           "en": "wildlifepark_cycle_overcast_day"
         },
-        "start": "2026-12-09 23:26:00",
-        "end": "2026-12-09 23:27:00",
+        "start": "2026-12-09 23:38:00",
+        "end": "2026-12-09 23:39:00",
         "duration_label": 1
       },
       "quest_ap26_fetch_04": {
@@ -3937,8 +3957,8 @@
           "cn": "aurora_soundbath_session",
           "en": "aurora_soundbath_session"
         },
-        "start": "2026-12-09 23:10:00",
-        "end": "2026-12-09 23:19:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:39:00",
         "duration_label": 9
       },
       "spiritshopitem_ap06unlock_ap18_fetch_05": {
@@ -4147,8 +4167,8 @@
           "cn": "skyfest_parade",
           "en": "skyfest_parade"
         },
-        "start": "2026-12-09 23:00:00",
-        "end": "2026-12-09 23:20:00",
+        "start": "2026-12-10 00:00:00",
+        "end": "2026-12-10 00:20:00",
         "duration_label": 20
       },
       "quest_ap29_fetch_07": {
@@ -4220,6 +4240,16 @@
         "start": "2025-02-03 16:00:00",
         "end": null,
         "duration_label": 99999999
+      },
+      "global_newyear_firework_interval": {
+        "label": {
+          "tw": "global_newyear_firework_interval",
+          "cn": "global_newyear_firework_interval",
+          "en": "global_newyear_firework_interval"
+        },
+        "start": "2026-12-10 00:00:00",
+        "end": "2026-12-10 00:05:00",
+        "duration_label": 5
       },
       "aurora_concert_countdown": {
         "label": {
@@ -4647,8 +4677,8 @@
           "cn": "elder_sanctuary_patrol",
           "en": "elder_sanctuary_patrol"
         },
-        "start": "2026-12-09 23:20:00",
-        "end": "2026-12-09 23:21:00",
+        "start": "2026-12-09 23:40:00",
+        "end": "2026-12-09 23:41:00",
         "duration_label": 1
       },
       "spiritshopitem_ap06unlock_ap20_fetch_06": {
@@ -4687,8 +4717,8 @@
           "cn": "ap18_ritual_02_audience_lobby",
           "en": "ap18_ritual_02_audience_lobby"
         },
-        "start": "2026-12-09 23:23:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:38:00",
+        "end": "2026-12-09 23:45:00",
         "duration_label": 7
       },
       "quest_ap27_fetch_01": {
@@ -4750,6 +4780,16 @@
         "start": "2026-10-16 15:00:00",
         "end": null,
         "duration_label": 99999999
+      },
+      "sunset_colosseum_firework_interval": {
+        "label": {
+          "tw": "sunset_colosseum_firework_interval",
+          "cn": "sunset_colosseum_firework_interval",
+          "en": "sunset_colosseum_firework_interval"
+        },
+        "start": "2026-12-10 00:00:00",
+        "end": "2026-12-10 00:03:00",
+        "duration_label": 3
       },
       "spiritshopitem_ap06unlock_ap20_fetch_10": {
         "label": {
@@ -4897,8 +4937,8 @@
           "cn": "wildlifepark_cycle_sunset",
           "en": "wildlifepark_cycle_sunset"
         },
-        "start": "2026-12-09 23:18:00",
-        "end": "2026-12-09 23:20:00",
+        "start": "2026-12-09 23:30:00",
+        "end": "2026-12-09 23:32:00",
         "duration_label": 2
       },
       "spiritshopitem_ap06unlock_ap15_fetch_04": {
@@ -4967,8 +5007,8 @@
           "cn": "hub_clocktower",
           "en": "hub_clocktower"
         },
-        "start": "2026-12-09 23:30:00",
-        "end": "2026-12-09 23:30:00",
+        "start": "2026-12-09 23:45:00",
+        "end": "2026-12-09 23:45:00",
         "duration_label": 0
       },
       "spiritshopitem_ap06unlock_fetch_night": {
@@ -5080,6 +5120,16 @@
         "start": "2022-04-25 15:00:00",
         "end": null,
         "duration_label": 99999999
+      },
+      "radiant_darkstone_despawn_warning": {
+        "label": {
+          "tw": "radiant_darkstone_despawn_warning",
+          "cn": "radiant_darkstone_despawn_warning",
+          "en": "radiant_darkstone_despawn_warning"
+        },
+        "start": "2026-12-09 23:58:00",
+        "end": "2026-12-09 23:59:00",
+        "duration_label": 1
       },
       "quest_ap31_fetch_02_painting_part8": {
         "label": {
@@ -5251,6 +5301,16 @@
         "end": "2026-12-10 00:00:00",
         "duration_label": 60
       },
+      "global_nature_geyser": {
+        "label": {
+          "tw": "global_nature_geyser",
+          "cn": "global_nature_geyser",
+          "en": "global_nature_geyser"
+        },
+        "start": "2026-12-10 00:00:00",
+        "end": "2026-12-10 00:15:00",
+        "duration_label": 15
+      },
       "spiritshopitem_ap06unlock_ap11_fetch_04": {
         "label": {
           "tw": "spiritshopitem_ap06unlock_ap11_fetch_04",
@@ -5277,8 +5337,8 @@
           "cn": "wildlifepark_cycle_night",
           "en": "wildlifepark_cycle_night"
         },
-        "start": "2026-12-09 23:21:00",
-        "end": "2026-12-09 23:24:00",
+        "start": "2026-12-09 23:33:00",
+        "end": "2026-12-09 23:36:00",
         "duration_label": 3
       },
       "social_prairie_cozycave": {
@@ -6142,156 +6202,11 @@
         "duration_label": 99999999
       }
     },
-    "fetched_at_fmt": "2026-12-09 23:18:00",
+    "fetched_at_fmt": "2026-12-09 23:30:52",
     "last_diff": {
-      "recorded_at_fmt": "2026-12-09 23:18:00",
-      "previous_fetched_at_fmt": "2026-12-05 13:30:48",
+      "recorded_at_fmt": "2026-12-09 23:30:52",
+      "previous_fetched_at_fmt": "2026-12-09 23:18:00",
       "added": [
-        {
-          "name": "aurora_minigame_2",
-          "label": {
-            "tw": "aurora_minigame_2",
-            "cn": "aurora_minigame_2",
-            "en": "aurora_minigame_2"
-          },
-          "start": "2026-12-09 23:15:00",
-          "end": "2026-12-09 23:27:00",
-          "duration_label": 12
-        },
-        {
-          "name": "event_rain_tcandles3",
-          "label": {
-            "tw": "event_rain_tcandles3",
-            "cn": "event_rain_tcandles3",
-            "en": "event_rain_tcandles3"
-          },
-          "start": "2026-12-09 16:00:00",
-          "end": "2026-12-10 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "global_fashion_citadel_remain",
-          "label": {
-            "tw": "global_fashion_citadel_remain",
-            "cn": "global_fashion_citadel_remain",
-            "en": "global_fashion_citadel_remain"
-          },
-          "start": "2026-12-08 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 4320
-        },
-        {
-          "name": "global_fashion_creatures_remain",
-          "label": {
-            "tw": "global_fashion_creatures_remain",
-            "cn": "global_fashion_creatures_remain",
-            "en": "global_fashion_creatures_remain"
-          },
-          "start": "2026-12-07 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 5760
-        },
-        {
-          "name": "global_fashion_icerink",
-          "label": {
-            "tw": "global_fashion_icerink",
-            "cn": "global_fashion_icerink",
-            "en": "global_fashion_icerink"
-          },
-          "start": "2026-12-09 16:00:00",
-          "end": "2026-12-10 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "global_fashion_icerink_remain",
-          "label": {
-            "tw": "global_fashion_icerink_remain",
-            "cn": "global_fashion_icerink_remain",
-            "en": "global_fashion_icerink_remain"
-          },
-          "start": "2026-12-09 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 2880
-        },
-        {
-          "name": "global_fashion_jewel_remain",
-          "label": {
-            "tw": "global_fashion_jewel_remain",
-            "cn": "global_fashion_jewel_remain",
-            "en": "global_fashion_jewel_remain"
-          },
-          "start": "2026-12-06 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 7200
-        },
-        {
-          "name": "global_fashion_misty_remain",
-          "label": {
-            "tw": "global_fashion_misty_remain",
-            "cn": "global_fashion_misty_remain",
-            "en": "global_fashion_misty_remain"
-          },
-          "start": "2026-12-05 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 8640
-        },
-        {
-          "name": "quest_tgc_office_jenova",
-          "label": {
-            "tw": "quest_tgc_office_jenova",
-            "cn": "quest_tgc_office_jenova",
-            "en": "quest_tgc_office_jenova"
-          },
-          "start": "2026-12-09 16:00:00",
-          "end": "2026-12-10 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "skyfest_galleryrainforest",
-          "label": {
-            "tw": "skyfest_galleryrainforest",
-            "cn": "skyfest_galleryrainforest",
-            "en": "skyfest_galleryrainforest"
-          },
-          "start": "2026-12-09 16:00:00",
-          "end": "2026-12-10 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "social_feed_prompt_inspirational_spark",
-          "label": {
-            "tw": "social_feed_prompt_inspirational_spark",
-            "cn": "social_feed_prompt_inspirational_spark",
-            "en": "social_feed_prompt_inspirational_spark"
-          },
-          "start": "2026-12-07 16:00:00",
-          "end": "2026-12-14 16:00:00",
-          "duration_label": 10080
-        }
-      ],
-      "removed": [
-        {
-          "name": "event_rain_tcandles1",
-          "label": {
-            "tw": "event_rain_tcandles1",
-            "cn": "event_rain_tcandles1",
-            "en": "event_rain_tcandles1"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-05 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "global_fashion_forest",
-          "label": {
-            "tw": "global_fashion_forest",
-            "cn": "global_fashion_forest",
-            "en": "global_fashion_forest"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-05 16:00:00",
-          "duration_label": 1440
-        },
         {
           "name": "global_nature_geyser",
           "label": {
@@ -6299,8 +6214,8 @@
             "cn": "global_nature_geyser",
             "en": "global_nature_geyser"
           },
-          "start": "2026-12-05 14:00:00",
-          "end": "2026-12-05 14:15:00",
+          "start": "2026-12-10 00:00:00",
+          "end": "2026-12-10 00:15:00",
           "duration_label": 15
         },
         {
@@ -6310,8 +6225,8 @@
             "cn": "global_newyear_firework_interval",
             "en": "global_newyear_firework_interval"
           },
-          "start": "2026-12-05 14:00:00",
-          "end": "2026-12-05 14:05:00",
+          "start": "2026-12-10 00:00:00",
+          "end": "2026-12-10 00:05:00",
           "duration_label": 5
         },
         {
@@ -6321,20 +6236,9 @@
             "cn": "mainstreet_cycle_morning_B",
             "en": "mainstreet_cycle_morning_B"
           },
-          "start": "2026-12-05 14:00:00",
-          "end": "2026-12-05 14:10:00",
+          "start": "2026-12-10 00:00:00",
+          "end": "2026-12-10 00:10:00",
           "duration_label": 10
-        },
-        {
-          "name": "quest_tgc_office_scott",
-          "label": {
-            "tw": "quest_tgc_office_scott",
-            "cn": "quest_tgc_office_scott",
-            "en": "quest_tgc_office_scott"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-05 16:00:00",
-          "duration_label": 1440
         },
         {
           "name": "radiant_darkstone_despawn",
@@ -6343,8 +6247,8 @@
             "cn": "radiant_darkstone_despawn",
             "en": "radiant_darkstone_despawn"
           },
-          "start": "2026-12-05 13:59:00",
-          "end": "2026-12-05 14:00:00",
+          "start": "2026-12-09 23:59:00",
+          "end": "2026-12-10 00:00:00",
           "duration_label": 1
         },
         {
@@ -6354,42 +6258,9 @@
             "cn": "radiant_darkstone_despawn_warning",
             "en": "radiant_darkstone_despawn_warning"
           },
-          "start": "2026-12-05 13:58:00",
-          "end": "2026-12-05 13:59:00",
+          "start": "2026-12-09 23:58:00",
+          "end": "2026-12-09 23:59:00",
           "duration_label": 1
-        },
-        {
-          "name": "skyfest_poolparty",
-          "label": {
-            "tw": "skyfest_poolparty",
-            "cn": "skyfest_poolparty",
-            "en": "skyfest_poolparty"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-05 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "social_feed_prompt_picture_perfect",
-          "label": {
-            "tw": "social_feed_prompt_picture_perfect",
-            "cn": "social_feed_prompt_picture_perfect",
-            "en": "social_feed_prompt_picture_perfect"
-          },
-          "start": "2026-11-30 16:00:00",
-          "end": "2026-12-07 16:00:00",
-          "duration_label": 10080
-        },
-        {
-          "name": "stormy_intensity_1",
-          "label": {
-            "tw": "stormy_intensity_1",
-            "cn": "stormy_intensity_1",
-            "en": "stormy_intensity_1"
-          },
-          "start": "2026-12-05 09:50:00",
-          "end": "2026-12-05 13:50:00",
-          "duration_label": 240
         },
         {
           "name": "sunset_colosseum_firework_interval",
@@ -6398,22 +6269,12 @@
             "cn": "sunset_colosseum_firework_interval",
             "en": "sunset_colosseum_firework_interval"
           },
-          "start": "2026-12-05 14:00:00",
-          "end": "2026-12-05 14:03:00",
+          "start": "2026-12-10 00:00:00",
+          "end": "2026-12-10 00:03:00",
           "duration_label": 3
-        },
-        {
-          "name": "visiting_vendor_doublefive",
-          "label": {
-            "tw": "visiting_vendor_doublefive",
-            "cn": "visiting_vendor_doublefive",
-            "en": "visiting_vendor_doublefive"
-          },
-          "start": "2026-12-03 16:00:00",
-          "end": "2026-12-07 16:00:00",
-          "duration_label": 5760
         }
-      ]
+      ],
+      "removed": []
     }
   },
   "video_defs": {
@@ -6668,7 +6529,7 @@
         "duration_fmt": "31:10"
       }
     },
-    "fetched_at_fmt": "2026-12-09 23:18:00",
+    "fetched_at_fmt": "2026-12-09 23:30:52",
     "last_diff": {
       "recorded_at_fmt": "2026-10-14 04:39:06",
       "previous_fetched_at_fmt": "2026-10-14 04:30:42",
