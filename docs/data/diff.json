@@ -3,21 +3,45 @@
   "diff": {
     "event_schedule": {
       "has_recorded_diff": true,
-      "recorded_at_fmt": "2026-12-11 16:30:38",
-      "previous_fetched_at_fmt": "2026-12-11 16:00:44",
+      "recorded_at_fmt": "2026-12-11 17:00:39",
+      "previous_fetched_at_fmt": "2026-12-11 16:30:38",
       "unchanged_since_last_change": false,
       "added": [
         {
-          "name": "aurora_minigame_1",
+          "name": "aurora_minigame_2",
           "label": {
-            "tw": "aurora_minigame_1",
-            "cn": "aurora_minigame_1",
-            "en": "aurora_minigame_1"
+            "tw": "aurora_minigame_2",
+            "cn": "aurora_minigame_2",
+            "en": "aurora_minigame_2"
           },
-          "start": "2026-12-11 17:00:00",
-          "end": "2026-12-11 17:12:00",
+          "start": "2026-12-11 17:15:00",
+          "end": "2026-12-11 17:27:00",
           "duration_label": 12
         },
+        {
+          "name": "aurora_minigame_3",
+          "label": {
+            "tw": "aurora_minigame_3",
+            "cn": "aurora_minigame_3",
+            "en": "aurora_minigame_3"
+          },
+          "start": "2026-12-11 17:30:00",
+          "end": "2026-12-11 17:42:00",
+          "duration_label": 12
+        },
+        {
+          "name": "mainstreet_cycle_overcast_day_B",
+          "label": {
+            "tw": "mainstreet_cycle_overcast_day_B",
+            "cn": "mainstreet_cycle_overcast_day_B",
+            "en": "mainstreet_cycle_overcast_day_B"
+          },
+          "start": "2026-12-11 17:10:00",
+          "end": "2026-12-11 17:15:00",
+          "duration_label": 5
+        }
+      ],
+      "removed": [
         {
           "name": "mainstreet_cycle_sunset_B",
           "label": {
@@ -30,424 +54,15 @@
           "duration_label": 10
         },
         {
-          "name": "social_nature2022turtle",
+          "name": "social_rain_grandmatable",
           "label": {
-            "tw": "social_nature2022turtle",
-            "cn": "social_nature2022turtle",
-            "en": "social_nature2022turtle"
+            "tw": "social_rain_grandmatable",
+            "cn": "social_rain_grandmatable",
+            "en": "social_rain_grandmatable"
           },
-          "start": "2026-12-11 16:50:00",
-          "end": "2026-12-11 17:00:00",
-          "duration_label": 10
-        },
-        {
-          "name": "social_sunsetskater",
-          "label": {
-            "tw": "social_sunsetskater",
-            "cn": "social_sunsetskater",
-            "en": "social_sunsetskater"
-          },
-          "start": "2026-12-11 17:00:00",
-          "end": "2026-12-11 17:15:00",
+          "start": "2026-12-11 16:30:00",
+          "end": "2026-12-11 16:45:00",
           "duration_label": 15
-        },
-        {
-          "name": "social_turtle_despawn",
-          "label": {
-            "tw": "social_turtle_despawn",
-            "cn": "social_turtle_despawn",
-            "en": "social_turtle_despawn"
-          },
-          "start": "2026-12-11 17:00:00",
-          "end": "2026-12-11 17:10:00",
-          "duration_label": 10
-        }
-      ],
-      "removed": [
-        {
-          "name": "aurora_minigame_4",
-          "label": {
-            "tw": "aurora_minigame_4",
-            "cn": "aurora_minigame_4",
-            "en": "aurora_minigame_4"
-          },
-          "start": "2026-12-11 15:45:00",
-          "end": "2026-12-11 15:57:00",
-          "duration_label": 12
-        },
-        {
-          "name": "dusk_darkstone_1",
-          "label": {
-            "tw": "dusk_darkstone_1",
-            "cn": "dusk_darkstone_1",
-            "en": "dusk_darkstone_1"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "event_sunset_tcandle_master",
-          "label": {
-            "tw": "event_sunset_tcandle_master",
-            "cn": "event_sunset_tcandle_master",
-            "en": "event_sunset_tcandle_master"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "event_sunset_tcandles1",
-          "label": {
-            "tw": "event_sunset_tcandles1",
-            "cn": "event_sunset_tcandles1",
-            "en": "event_sunset_tcandles1"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "event_sunset_tcandles2",
-          "label": {
-            "tw": "event_sunset_tcandles2",
-            "cn": "event_sunset_tcandles2",
-            "en": "event_sunset_tcandles2"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "global_fashion",
-          "label": {
-            "tw": "global_fashion",
-            "cn": "global_fashion",
-            "en": "global_fashion"
-          },
-          "start": "2026-11-27 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 20160
-        },
-        {
-          "name": "global_fashion_ancestors_remain",
-          "label": {
-            "tw": "global_fashion_ancestors_remain",
-            "cn": "global_fashion_ancestors_remain",
-            "en": "global_fashion_ancestors_remain"
-          },
-          "start": "2026-11-27 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 20160
-        },
-        {
-          "name": "global_fashion_citadel_remain",
-          "label": {
-            "tw": "global_fashion_citadel_remain",
-            "cn": "global_fashion_citadel_remain",
-            "en": "global_fashion_citadel_remain"
-          },
-          "start": "2026-12-08 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 4320
-        },
-        {
-          "name": "global_fashion_creatures_remain",
-          "label": {
-            "tw": "global_fashion_creatures_remain",
-            "cn": "global_fashion_creatures_remain",
-            "en": "global_fashion_creatures_remain"
-          },
-          "start": "2026-12-07 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 5760
-        },
-        {
-          "name": "global_fashion_dreamscape_remain",
-          "label": {
-            "tw": "global_fashion_dreamscape_remain",
-            "cn": "global_fashion_dreamscape_remain",
-            "en": "global_fashion_dreamscape_remain"
-          },
-          "start": "2026-12-02 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 12960
-        },
-        {
-          "name": "global_fashion_fireside_remain",
-          "label": {
-            "tw": "global_fashion_fireside_remain",
-            "cn": "global_fashion_fireside_remain",
-            "en": "global_fashion_fireside_remain"
-          },
-          "start": "2026-12-01 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 14400
-        },
-        {
-          "name": "global_fashion_forest_remain",
-          "label": {
-            "tw": "global_fashion_forest_remain",
-            "cn": "global_fashion_forest_remain",
-            "en": "global_fashion_forest_remain"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 10080
-        },
-        {
-          "name": "global_fashion_glamour",
-          "label": {
-            "tw": "global_fashion_glamour",
-            "cn": "global_fashion_glamour",
-            "en": "global_fashion_glamour"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "global_fashion_glamour_remain",
-          "label": {
-            "tw": "global_fashion_glamour_remain",
-            "cn": "global_fashion_glamour_remain",
-            "en": "global_fashion_glamour_remain"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "global_fashion_grandma_remain",
-          "label": {
-            "tw": "global_fashion_grandma_remain",
-            "cn": "global_fashion_grandma_remain",
-            "en": "global_fashion_grandma_remain"
-          },
-          "start": "2026-11-29 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 17280
-        },
-        {
-          "name": "global_fashion_icerink_remain",
-          "label": {
-            "tw": "global_fashion_icerink_remain",
-            "cn": "global_fashion_icerink_remain",
-            "en": "global_fashion_icerink_remain"
-          },
-          "start": "2026-12-09 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 2880
-        },
-        {
-          "name": "global_fashion_jewel_remain",
-          "label": {
-            "tw": "global_fashion_jewel_remain",
-            "cn": "global_fashion_jewel_remain",
-            "en": "global_fashion_jewel_remain"
-          },
-          "start": "2026-12-06 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 7200
-        },
-        {
-          "name": "global_fashion_misty_remain",
-          "label": {
-            "tw": "global_fashion_misty_remain",
-            "cn": "global_fashion_misty_remain",
-            "en": "global_fashion_misty_remain"
-          },
-          "start": "2026-12-05 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 8640
-        },
-        {
-          "name": "global_fashion_raincave_remain",
-          "label": {
-            "tw": "global_fashion_raincave_remain",
-            "cn": "global_fashion_raincave_remain",
-            "en": "global_fashion_raincave_remain"
-          },
-          "start": "2026-11-28 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 18720
-        },
-        {
-          "name": "global_fashion_rose_remain",
-          "label": {
-            "tw": "global_fashion_rose_remain",
-            "cn": "global_fashion_rose_remain",
-            "en": "global_fashion_rose_remain"
-          },
-          "start": "2026-11-30 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 15840
-        },
-        {
-          "name": "global_fashion_seaside_remain",
-          "label": {
-            "tw": "global_fashion_seaside_remain",
-            "cn": "global_fashion_seaside_remain",
-            "en": "global_fashion_seaside_remain"
-          },
-          "start": "2026-12-03 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 11520
-        },
-        {
-          "name": "global_home_spellshop",
-          "label": {
-            "tw": "global_home_spellshop",
-            "cn": "global_home_spellshop",
-            "en": "global_home_spellshop"
-          },
-          "start": "2026-11-27 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 20160
-        },
-        {
-          "name": "global_nature_geyser",
-          "label": {
-            "tw": "global_nature_geyser",
-            "cn": "global_nature_geyser",
-            "en": "global_nature_geyser"
-          },
-          "start": "2026-12-11 16:00:00",
-          "end": "2026-12-11 16:15:00",
-          "duration_label": 15
-        },
-        {
-          "name": "mainstreet_cycle_overcast_day_B",
-          "label": {
-            "tw": "mainstreet_cycle_overcast_day_B",
-            "cn": "mainstreet_cycle_overcast_day_B",
-            "en": "mainstreet_cycle_overcast_day_B"
-          },
-          "start": "2026-12-11 16:10:00",
-          "end": "2026-12-11 16:15:00",
-          "duration_label": 5
-        },
-        {
-          "name": "musicshop_weekly_rotation_01",
-          "label": {
-            "tw": "musicshop_weekly_rotation_01",
-            "cn": "musicshop_weekly_rotation_01",
-            "en": "musicshop_weekly_rotation_01"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 10080
-        },
-        {
-          "name": "quest_tgc_office_yui",
-          "label": {
-            "tw": "quest_tgc_office_yui",
-            "cn": "quest_tgc_office_yui",
-            "en": "quest_tgc_office_yui"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "radiance_event_dye_exchange_02",
-          "label": {
-            "tw": "radiance_event_dye_exchange_02",
-            "cn": "radiance_event_dye_exchange_02",
-            "en": "radiance_event_dye_exchange_02"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 10080
-        },
-        {
-          "name": "rain_darkstone_1",
-          "label": {
-            "tw": "rain_darkstone_1",
-            "cn": "rain_darkstone_1",
-            "en": "rain_darkstone_1"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "rain_quest",
-          "label": {
-            "tw": "rain_quest",
-            "cn": "rain_quest",
-            "en": "rain_quest"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "season_a_rain_candles1",
-          "label": {
-            "tw": "season_a_rain_candles1",
-            "cn": "season_a_rain_candles1",
-            "en": "season_a_rain_candles1"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "season_a_rain_candles2",
-          "label": {
-            "tw": "season_a_rain_candles2",
-            "cn": "season_a_rain_candles2",
-            "en": "season_a_rain_candles2"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "skyfest_skibi",
-          "label": {
-            "tw": "skyfest_skibi",
-            "cn": "skyfest_skibi",
-            "en": "skyfest_skibi"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "stormy_night",
-          "label": {
-            "tw": "stormy_night",
-            "cn": "stormy_night",
-            "en": "stormy_night"
-          },
-          "start": "2026-12-10 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 1440
-        },
-        {
-          "name": "weekly_dye_rotation_02",
-          "label": {
-            "tw": "weekly_dye_rotation_02",
-            "cn": "weekly_dye_rotation_02",
-            "en": "weekly_dye_rotation_02"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 10080
-        },
-        {
-          "name": "weekly_prop_rotation_09",
-          "label": {
-            "tw": "weekly_prop_rotation_09",
-            "cn": "weekly_prop_rotation_09",
-            "en": "weekly_prop_rotation_09"
-          },
-          "start": "2026-12-04 16:00:00",
-          "end": "2026-12-11 16:00:00",
-          "duration_label": 10080
         }
       ]
     },
