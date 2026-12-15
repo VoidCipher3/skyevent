@@ -6885,7 +6885,6 @@
       "collectible_yawn",
       "creativehall_loop1",
       "day_boat",
-      "day_fairyring",
       "dusk_darkstone_0",
       "dusk_embersanctuary_on",
       "elder_sanctuary_patrol",
@@ -6936,7 +6935,6 @@
       "hub_clocktower",
       "mainstreet_cycle_day_B",
       "mainstreet_cycle_morning_B",
-      "mainstreet_cycle_night_B",
       "mainstreet_cycle_overcast_day_B",
       "musicshop_weekly_rotation_02",
       "nature_geyser_on",
@@ -7161,8 +7159,6 @@
       "quest_sunset_yeti_race",
       "quest_tgc_office_travis",
       "radiance_event_dye_exchange_03",
-      "radiant_darkstone_despawn",
-      "radiant_darkstone_despawn_warning",
       "radiant_darkstone_enable",
       "radiant_darkstone_spawn",
       "rain_darkstone_0",
@@ -7191,7 +7187,6 @@
       "social_eelwatercreature",
       "social_feed_prompt_inner_artist",
       "social_feed_prompt_wonderland_welcome",
-      "social_nature2022turtle",
       "social_prairie_cozycave",
       "social_rain_bonfirecamp",
       "social_skyway_speedtube",
@@ -7387,7 +7382,7 @@
       "wildlifepark_cycle_sunset",
       "wing_buff_conversion_period"
     ],
-    "total": 816,
-    "active_count": 593
+    "total": 796,
+    "active_count": 592
   }
 }
