@@ -3,43 +3,33 @@
   "diff": {
     "event_schedule": {
       "has_recorded_diff": true,
-      "recorded_at_fmt": "2026-12-15 15:34:23",
-      "previous_fetched_at_fmt": "2026-12-15 15:30:38",
+      "recorded_at_fmt": "2026-12-15 15:43:05",
+      "previous_fetched_at_fmt": "2026-12-15 15:34:23",
       "unchanged_since_last_change": false,
-      "added": [],
+      "added": [
+        {
+          "name": "mainstreet_cycle_overcast_day_B",
+          "label": {
+            "tw": "mainstreet_cycle_overcast_day_B",
+            "cn": "mainstreet_cycle_overcast_day_B",
+            "en": "mainstreet_cycle_overcast_day_B"
+          },
+          "start": "2026-12-15 16:10:00",
+          "end": "2026-12-15 16:15:00",
+          "duration_label": 5
+        }
+      ],
       "removed": [
         {
-          "name": "aurora_minigame_2",
+          "name": "skyfest_fireworks_show_act4",
           "label": {
-            "tw": "aurora_minigame_2",
-            "cn": "aurora_minigame_2",
-            "en": "aurora_minigame_2"
+            "tw": "skyfest_fireworks_show_act4",
+            "cn": "skyfest_fireworks_show_act4",
+            "en": "skyfest_fireworks_show_act4"
           },
-          "start": "2026-12-15 15:15:00",
-          "end": "2026-12-15 15:27:00",
-          "duration_label": 12
-        },
-        {
-          "name": "skyfest_fireworks_show_act2",
-          "label": {
-            "tw": "skyfest_fireworks_show_act2",
-            "cn": "skyfest_fireworks_show_act2",
-            "en": "skyfest_fireworks_show_act2"
-          },
-          "start": "2026-12-15 15:25:00",
-          "end": "2026-12-15 15:28:00",
-          "duration_label": 3
-        },
-        {
-          "name": "skyfest_fireworks_show_act3",
-          "label": {
-            "tw": "skyfest_fireworks_show_act3",
-            "cn": "skyfest_fireworks_show_act3",
-            "en": "skyfest_fireworks_show_act3"
-          },
-          "start": "2026-12-15 15:28:00",
-          "end": "2026-12-15 15:29:00",
-          "duration_label": 1
+          "start": "2026-12-15 15:29:00",
+          "end": "2026-12-15 15:37:00",
+          "duration_label": 8
         }
       ]
     },

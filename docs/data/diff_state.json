@@ -547,8 +547,8 @@
           "cn": "te_ep_2",
           "en": "te_ep_2"
         },
-        "start": "2026-12-15 15:25:00",
-        "end": "2026-12-15 15:40:00",
+        "start": "2026-12-15 15:45:00",
+        "end": "2026-12-15 16:00:00",
         "duration_label": 15
       },
       "quest_ap25_fetch_03": {
@@ -677,8 +677,8 @@
           "cn": "halloween_bossfight_audience_timer",
           "en": "halloween_bossfight_audience_timer"
         },
-        "start": "2026-12-15 15:40:00",
-        "end": "2026-12-15 15:40:00",
+        "start": "2026-12-15 15:50:00",
+        "end": "2026-12-15 15:50:00",
         "duration_label": 0
       },
       "quest_ap30_fetch_01": {
@@ -697,8 +697,8 @@
           "cn": "every_other_minute",
           "en": "every_other_minute"
         },
-        "start": "2026-12-15 15:34:00",
-        "end": "2026-12-15 15:35:00",
+        "start": "2026-12-15 15:44:00",
+        "end": "2026-12-15 15:45:00",
         "duration_label": 1
       },
       "spiritshopitem_ap06unlock_ap20_fetch_02": {
@@ -1157,8 +1157,8 @@
           "cn": "snake_random_rail",
           "en": "snake_random_rail"
         },
-        "start": "2026-12-15 15:30:00",
-        "end": "2026-12-15 15:36:00",
+        "start": "2026-12-15 15:42:00",
+        "end": "2026-12-15 15:48:00",
         "duration_label": 6
       },
       "ap18_ritual_timer_15": {
@@ -1487,8 +1487,8 @@
           "cn": "fetch_manta_fertilizer_01",
           "en": "fetch_manta_fertilizer_01"
         },
-        "start": "2026-12-15 15:36:00",
-        "end": "2026-12-15 15:38:00",
+        "start": "2026-12-15 15:44:00",
+        "end": "2026-12-15 15:46:00",
         "duration_label": 2
       },
       "wildlifepark_cycle_day": {
@@ -1497,8 +1497,8 @@
           "cn": "wildlifepark_cycle_day",
           "en": "wildlifepark_cycle_day"
         },
-        "start": "2026-12-15 15:39:00",
-        "end": "2026-12-15 15:42:00",
+        "start": "2026-12-15 15:51:00",
+        "end": "2026-12-15 15:54:00",
         "duration_label": 3
       },
       "spiritshopitem_ap06unlock_ap18_fetch_03": {
@@ -1627,8 +1627,8 @@
           "cn": "skyfest_fireworks_show_medpad",
           "en": "skyfest_fireworks_show_medpad"
         },
-        "start": "2026-12-15 15:21:00",
-        "end": "2026-12-15 15:37:00",
+        "start": "2026-12-15 16:21:00",
+        "end": "2026-12-15 16:37:00",
         "duration_label": 16
       },
       "spiritshopitem_ap06unlock_ap12_fetch_05": {
@@ -1647,8 +1647,8 @@
           "cn": "aurora_minigame_vote_rotation",
           "en": "aurora_minigame_vote_rotation"
         },
-        "start": "2026-12-15 15:34:00",
-        "end": "2026-12-15 15:36:00",
+        "start": "2026-12-15 15:42:00",
+        "end": "2026-12-15 15:44:00",
         "duration_label": 2
       },
       "visiting_vendor_questap15": {
@@ -1751,6 +1751,16 @@
         "end": null,
         "duration_label": 99999999
       },
+      "mainstreet_cycle_overcast_day_B": {
+        "label": {
+          "tw": "mainstreet_cycle_overcast_day_B",
+          "cn": "mainstreet_cycle_overcast_day_B",
+          "en": "mainstreet_cycle_overcast_day_B"
+        },
+        "start": "2026-12-15 16:10:00",
+        "end": "2026-12-15 16:15:00",
+        "duration_label": 5
+      },
       "aurora_eyesofachild_countdown": {
         "label": {
           "tw": "aurora_eyesofachild_countdown",
@@ -1797,8 +1807,8 @@
           "cn": "halloween_bossfight_audience_game",
           "en": "halloween_bossfight_audience_game"
         },
-        "start": "2026-12-15 15:30:00",
-        "end": "2026-12-15 15:39:00",
+        "start": "2026-12-15 15:40:00",
+        "end": "2026-12-15 15:49:00",
         "duration_label": 9
       },
       "collectible_hesitate": {
@@ -1867,8 +1877,8 @@
           "cn": "visiting_vendor_ap22_miniquest_house",
           "en": "visiting_vendor_ap22_miniquest_house"
         },
-        "start": "2026-12-14 15:35:00",
-        "end": "2026-12-15 15:35:00",
+        "start": "2026-12-14 15:44:00",
+        "end": "2026-12-15 15:44:00",
         "duration_label": 1440
       },
       "social_feed_prompt_wonderland_welcome": {
@@ -1917,8 +1927,8 @@
           "cn": "te_ep_1",
           "en": "te_ep_1"
         },
-        "start": "2026-12-15 15:20:00",
-        "end": "2026-12-15 15:35:00",
+        "start": "2026-12-15 15:40:00",
+        "end": "2026-12-15 15:55:00",
         "duration_label": 15
       },
       "spiritshopitem_ap06unlock_ap07_fetch_05": {
@@ -2477,8 +2487,8 @@
           "cn": "snake_coin",
           "en": "snake_coin"
         },
-        "start": "2026-12-15 15:34:00",
-        "end": "2026-12-15 15:35:00",
+        "start": "2026-12-15 15:43:00",
+        "end": "2026-12-15 15:44:00",
         "duration_label": 1
       },
       "quest_ap22_fetch_03": {
@@ -2617,8 +2627,8 @@
           "cn": "feast_teatable_rotation",
           "en": "feast_teatable_rotation"
         },
-        "start": "2026-12-15 15:30:00",
-        "end": "2026-12-15 15:36:00",
+        "start": "2026-12-15 15:42:00",
+        "end": "2026-12-15 15:48:00",
         "duration_label": 6
       },
       "quest_ap22_miniShop_02": {
@@ -2877,8 +2887,8 @@
           "cn": "wildlifepark_cycle_morning",
           "en": "wildlifepark_cycle_morning"
         },
-        "start": "2026-12-15 15:36:00",
-        "end": "2026-12-15 15:38:00",
+        "start": "2026-12-15 15:48:00",
+        "end": "2026-12-15 15:50:00",
         "duration_label": 2
       },
       "quest_ap18_fetch_02": {
@@ -3267,8 +3277,8 @@
           "cn": "visiting_vendor_ap22_miniquest_shop",
           "en": "visiting_vendor_ap22_miniquest_shop"
         },
-        "start": "2026-12-14 15:35:00",
-        "end": "2026-12-15 15:35:00",
+        "start": "2026-12-14 15:44:00",
+        "end": "2026-12-15 15:44:00",
         "duration_label": 1440
       },
       "quest_ap32_fetch_02": {
@@ -3437,8 +3447,8 @@
           "cn": "visiting_vendor_ap22_miniquest_social",
           "en": "visiting_vendor_ap22_miniquest_social"
         },
-        "start": "2026-12-14 15:35:00",
-        "end": "2026-12-15 15:35:00",
+        "start": "2026-12-14 15:44:00",
+        "end": "2026-12-15 15:44:00",
         "duration_label": 1440
       },
       "quest_ap26_fetch_02": {
@@ -3677,8 +3687,8 @@
           "cn": "wildlifepark_cycle_overcast_day",
           "en": "wildlifepark_cycle_overcast_day"
         },
-        "start": "2026-12-15 15:38:00",
-        "end": "2026-12-15 15:39:00",
+        "start": "2026-12-15 15:50:00",
+        "end": "2026-12-15 15:51:00",
         "duration_label": 1
       },
       "quest_ap26_fetch_04": {
@@ -3917,8 +3927,8 @@
           "cn": "aurora_soundbath_session",
           "en": "aurora_soundbath_session"
         },
-        "start": "2026-12-15 15:30:00",
-        "end": "2026-12-15 15:39:00",
+        "start": "2026-12-15 15:40:00",
+        "end": "2026-12-15 15:49:00",
         "duration_label": 9
       },
       "spiritshopitem_ap06unlock_ap18_fetch_05": {
@@ -4637,8 +4647,8 @@
           "cn": "elder_sanctuary_patrol",
           "en": "elder_sanctuary_patrol"
         },
-        "start": "2026-12-15 15:40:00",
-        "end": "2026-12-15 15:41:00",
+        "start": "2026-12-15 16:00:00",
+        "end": "2026-12-15 16:01:00",
         "duration_label": 1
       },
       "spiritshopitem_ap06unlock_ap20_fetch_06": {
@@ -4880,16 +4890,6 @@
         "start": "2024-04-22 15:00:00",
         "end": null,
         "duration_label": 99999999
-      },
-      "skyfest_fireworks_show_act4": {
-        "label": {
-          "tw": "skyfest_fireworks_show_act4",
-          "cn": "skyfest_fireworks_show_act4",
-          "en": "skyfest_fireworks_show_act4"
-        },
-        "start": "2026-12-15 15:29:00",
-        "end": "2026-12-15 15:37:00",
-        "duration_label": 8
       },
       "quest_ap22_fetch_05": {
         "label": {
@@ -5297,8 +5297,8 @@
           "cn": "wildlifepark_cycle_night",
           "en": "wildlifepark_cycle_night"
         },
-        "start": "2026-12-15 15:33:00",
-        "end": "2026-12-15 15:36:00",
+        "start": "2026-12-15 15:45:00",
+        "end": "2026-12-15 15:48:00",
         "duration_label": 3
       },
       "social_prairie_cozycave": {
@@ -5367,8 +5367,8 @@
           "cn": "mainstreet_cycle_day_B",
           "en": "mainstreet_cycle_day_B"
         },
-        "start": "2026-12-15 15:15:00",
-        "end": "2026-12-15 15:40:00",
+        "start": "2026-12-15 16:15:00",
+        "end": "2026-12-15 16:40:00",
         "duration_label": 25
       },
       "visiting_vendor_questap24": {
@@ -6142,44 +6142,34 @@
         "duration_label": 99999999
       }
     },
-    "fetched_at_fmt": "2026-12-15 15:34:23",
+    "fetched_at_fmt": "2026-12-15 15:43:05",
     "last_diff": {
-      "recorded_at_fmt": "2026-12-15 15:34:23",
-      "previous_fetched_at_fmt": "2026-12-15 15:30:38",
-      "added": [],
+      "recorded_at_fmt": "2026-12-15 15:43:05",
+      "previous_fetched_at_fmt": "2026-12-15 15:34:23",
+      "added": [
+        {
+          "name": "mainstreet_cycle_overcast_day_B",
+          "label": {
+            "tw": "mainstreet_cycle_overcast_day_B",
+            "cn": "mainstreet_cycle_overcast_day_B",
+            "en": "mainstreet_cycle_overcast_day_B"
+          },
+          "start": "2026-12-15 16:10:00",
+          "end": "2026-12-15 16:15:00",
+          "duration_label": 5
+        }
+      ],
       "removed": [
         {
-          "name": "aurora_minigame_2",
+          "name": "skyfest_fireworks_show_act4",
           "label": {
-            "tw": "aurora_minigame_2",
-            "cn": "aurora_minigame_2",
-            "en": "aurora_minigame_2"
+            "tw": "skyfest_fireworks_show_act4",
+            "cn": "skyfest_fireworks_show_act4",
+            "en": "skyfest_fireworks_show_act4"
           },
-          "start": "2026-12-15 15:15:00",
-          "end": "2026-12-15 15:27:00",
-          "duration_label": 12
-        },
-        {
-          "name": "skyfest_fireworks_show_act2",
-          "label": {
-            "tw": "skyfest_fireworks_show_act2",
-            "cn": "skyfest_fireworks_show_act2",
-            "en": "skyfest_fireworks_show_act2"
-          },
-          "start": "2026-12-15 15:25:00",
-          "end": "2026-12-15 15:28:00",
-          "duration_label": 3
-        },
-        {
-          "name": "skyfest_fireworks_show_act3",
-          "label": {
-            "tw": "skyfest_fireworks_show_act3",
-            "cn": "skyfest_fireworks_show_act3",
-            "en": "skyfest_fireworks_show_act3"
-          },
-          "start": "2026-12-15 15:28:00",
-          "end": "2026-12-15 15:29:00",
-          "duration_label": 1
+          "start": "2026-12-15 15:29:00",
+          "end": "2026-12-15 15:37:00",
+          "duration_label": 8
         }
       ]
     }
@@ -6436,7 +6426,7 @@
         "duration_fmt": "31:10"
       }
     },
-    "fetched_at_fmt": "2026-12-15 15:34:23",
+    "fetched_at_fmt": "2026-12-15 15:43:05",
     "last_diff": {
       "recorded_at_fmt": "2026-10-14 04:39:06",
       "previous_fetched_at_fmt": "2026-10-14 04:30:42",

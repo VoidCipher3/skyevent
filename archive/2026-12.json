@@ -6941,6 +6941,7 @@
       "mainstreet_cycle_day_B",
       "mainstreet_cycle_morning_B",
       "mainstreet_cycle_night_B",
+      "mainstreet_cycle_overcast_day_B",
       "mainstreet_cycle_sunset_B",
       "musicshop_weekly_rotation_02",
       "nature_geyser_on",
@@ -7186,7 +7187,6 @@
       "season_a_rain_candles2",
       "skyfest_fireworks_show",
       "skyfest_fireworks_show_act1",
-      "skyfest_fireworks_show_act4",
       "skyfest_fireworks_show_medpad",
       "skyfest_gallerydawn",
       "skyfest_oreo",
@@ -7395,7 +7395,7 @@
       "wildlifepark_cycle_sunset",
       "wing_buff_conversion_period"
     ],
-    "total": 898,
-    "active_count": 591
+    "total": 914,
+    "active_count": 592
   }
 }
