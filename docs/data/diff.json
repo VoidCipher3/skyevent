@@ -3,11 +3,21 @@
   "diff": {
     "event_schedule": {
       "has_recorded_diff": true,
-      "recorded_at_fmt": "2026-12-15 15:03:54",
-      "previous_fetched_at_fmt": "2026-12-15 15:00:40",
+      "recorded_at_fmt": "2026-12-15 15:30:38",
+      "previous_fetched_at_fmt": "2026-12-15 15:03:54",
       "unchanged_since_last_change": false,
-      "added": [],
-      "removed": [
+      "added": [
+        {
+          "name": "aurora_minigame_4",
+          "label": {
+            "tw": "aurora_minigame_4",
+            "cn": "aurora_minigame_4",
+            "en": "aurora_minigame_4"
+          },
+          "start": "2026-12-15 15:45:00",
+          "end": "2026-12-15 15:57:00",
+          "duration_label": 12
+        },
         {
           "name": "day_fairyring",
           "label": {
@@ -15,9 +25,64 @@
             "cn": "day_fairyring",
             "en": "day_fairyring"
           },
-          "start": "2026-12-15 14:50:00",
-          "end": "2026-12-15 15:00:00",
+          "start": "2026-12-15 15:50:00",
+          "end": "2026-12-15 16:00:00",
           "duration_label": 10
+        },
+        {
+          "name": "dusk_darkstone_1",
+          "label": {
+            "tw": "dusk_darkstone_1",
+            "cn": "dusk_darkstone_1",
+            "en": "dusk_darkstone_1"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "event_sunset_tcandle_master",
+          "label": {
+            "tw": "event_sunset_tcandle_master",
+            "cn": "event_sunset_tcandle_master",
+            "en": "event_sunset_tcandle_master"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "event_sunset_tcandles1",
+          "label": {
+            "tw": "event_sunset_tcandles1",
+            "cn": "event_sunset_tcandles1",
+            "en": "event_sunset_tcandles1"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "event_sunset_tcandles2",
+          "label": {
+            "tw": "event_sunset_tcandles2",
+            "cn": "event_sunset_tcandles2",
+            "en": "event_sunset_tcandles2"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "global_nature_geyser",
+          "label": {
+            "tw": "global_nature_geyser",
+            "cn": "global_nature_geyser",
+            "en": "global_nature_geyser"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-15 16:15:00",
+          "duration_label": 15
         },
         {
           "name": "mainstreet_cycle_night_B",
@@ -26,9 +91,31 @@
             "cn": "mainstreet_cycle_night_B",
             "en": "mainstreet_cycle_night_B"
           },
-          "start": "2026-12-15 14:50:00",
-          "end": "2026-12-15 15:00:00",
+          "start": "2026-12-15 15:50:00",
+          "end": "2026-12-15 16:00:00",
           "duration_label": 10
+        },
+        {
+          "name": "mainstreet_cycle_sunset_B",
+          "label": {
+            "tw": "mainstreet_cycle_sunset_B",
+            "cn": "mainstreet_cycle_sunset_B",
+            "en": "mainstreet_cycle_sunset_B"
+          },
+          "start": "2026-12-15 15:40:00",
+          "end": "2026-12-15 15:50:00",
+          "duration_label": 10
+        },
+        {
+          "name": "quest_tgc_office_vince",
+          "label": {
+            "tw": "quest_tgc_office_vince",
+            "cn": "quest_tgc_office_vince",
+            "en": "quest_tgc_office_vince"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
         },
         {
           "name": "radiant_darkstone_despawn",
@@ -37,8 +124,8 @@
             "cn": "radiant_darkstone_despawn",
             "en": "radiant_darkstone_despawn"
           },
-          "start": "2026-12-15 14:59:00",
-          "end": "2026-12-15 15:00:00",
+          "start": "2026-12-15 15:59:00",
+          "end": "2026-12-15 16:00:00",
           "duration_label": 1
         },
         {
@@ -48,19 +135,120 @@
             "cn": "radiant_darkstone_despawn_warning",
             "en": "radiant_darkstone_despawn_warning"
           },
-          "start": "2026-12-15 14:58:00",
-          "end": "2026-12-15 14:59:00",
+          "start": "2026-12-15 15:58:00",
+          "end": "2026-12-15 15:59:00",
           "duration_label": 1
         },
         {
-          "name": "social_nature2022turtle",
+          "name": "rain_darkstone_1",
           "label": {
-            "tw": "social_nature2022turtle",
-            "cn": "social_nature2022turtle",
-            "en": "social_nature2022turtle"
+            "tw": "rain_darkstone_1",
+            "cn": "rain_darkstone_1",
+            "en": "rain_darkstone_1"
           },
-          "start": "2026-12-15 14:50:00",
-          "end": "2026-12-15 15:00:00",
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "rain_quest",
+          "label": {
+            "tw": "rain_quest",
+            "cn": "rain_quest",
+            "en": "rain_quest"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "season_a_rain_candles1",
+          "label": {
+            "tw": "season_a_rain_candles1",
+            "cn": "season_a_rain_candles1",
+            "en": "season_a_rain_candles1"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "season_a_rain_candles2",
+          "label": {
+            "tw": "season_a_rain_candles2",
+            "cn": "season_a_rain_candles2",
+            "en": "season_a_rain_candles2"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "skyfest_oreo",
+          "label": {
+            "tw": "skyfest_oreo",
+            "cn": "skyfest_oreo",
+            "en": "skyfest_oreo"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "stormy_night",
+          "label": {
+            "tw": "stormy_night",
+            "cn": "stormy_night",
+            "en": "stormy_night"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-16 16:00:00",
+          "duration_label": 1440
+        },
+        {
+          "name": "survey_season_32_end",
+          "label": {
+            "tw": "survey_season_32_end",
+            "cn": "survey_season_32_end",
+            "en": "survey_season_32_end"
+          },
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-29 16:00:00",
+          "duration_label": 20160
+        }
+      ],
+      "removed": [
+        {
+          "name": "aurora_minigame_1",
+          "label": {
+            "tw": "aurora_minigame_1",
+            "cn": "aurora_minigame_1",
+            "en": "aurora_minigame_1"
+          },
+          "start": "2026-12-15 15:00:00",
+          "end": "2026-12-15 15:12:00",
+          "duration_label": 12
+        },
+        {
+          "name": "mainstreet_cycle_overcast_day_B",
+          "label": {
+            "tw": "mainstreet_cycle_overcast_day_B",
+            "cn": "mainstreet_cycle_overcast_day_B",
+            "en": "mainstreet_cycle_overcast_day_B"
+          },
+          "start": "2026-12-15 15:10:00",
+          "end": "2026-12-15 15:15:00",
+          "duration_label": 5
+        },
+        {
+          "name": "social_turtle_despawn",
+          "label": {
+            "tw": "social_turtle_despawn",
+            "cn": "social_turtle_despawn",
+            "en": "social_turtle_despawn"
+          },
+          "start": "2026-12-15 15:00:00",
+          "end": "2026-12-15 15:10:00",
           "duration_label": 10
         }
       ]
