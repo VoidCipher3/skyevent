@@ -2,16 +2,16 @@
   "ok": true,
   "server": "global",
   "meta": {
-    "fetched_at_fmt": "2026-12-21 02:56:57",
+    "fetched_at_fmt": "2026-12-21 03:01:04",
     "auto_refresh": true,
     "refresh_interval_hours": 0.5
   },
   "data": {
-    "server_time_fmt": "2026-12-21 02:56:57",
-    "valid_until_fmt": "2026-12-21 03:26:57",
+    "server_time_fmt": "2026-12-21 03:01:04",
+    "valid_until_fmt": "2026-12-21 03:31:04",
     "base_time_fmt": "2020-04-20 15:00:00",
     "total": 823,
-    "active_count": 609,
+    "active_count": 592,
     "events": [
       {
         "name": "social_dusk_spitroastpassive",
@@ -780,7 +780,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 15,
         "duration_label": 15,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -948,7 +948,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 10,
         "duration_label": 10,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -1005,7 +1005,7 @@
         "duration_minutes": 0,
         "duration_label": 0,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "halloween_bossfight_audience_timer",
@@ -1088,7 +1088,7 @@
         "end": "2026-12-21 02:57:00",
         "duration_minutes": 1,
         "duration_label": 1,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -1103,7 +1103,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "every_other_minute",
@@ -1117,7 +1117,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "every_other_minute",
@@ -1732,7 +1732,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -1970,7 +1970,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 7,
         "duration_label": 7,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -2208,7 +2208,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 6,
         "duration_label": 6,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -2222,8 +2222,8 @@
         "end": "2026-12-21 03:06:00",
         "duration_minutes": 6,
         "duration_label": 6,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "snake_random_rail",
@@ -2306,7 +2306,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 15,
         "duration_label": 15,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -2320,8 +2320,8 @@
         "end": "2026-12-21 03:15:00",
         "duration_minutes": 15,
         "duration_label": 15,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "ap18_ritual_timer_15",
@@ -2838,7 +2838,7 @@
         "end": "2026-12-21 02:58:00",
         "duration_minutes": 2,
         "duration_label": 2,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -2852,8 +2852,8 @@
         "end": "2026-12-21 03:02:00",
         "duration_minutes": 2,
         "duration_label": 2,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "fetch_manta_fertilizer_01",
@@ -3076,7 +3076,7 @@
         "end": "2026-12-21 02:58:00",
         "duration_minutes": 4,
         "duration_label": 4,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -3230,7 +3230,7 @@
         "end": "2026-12-21 02:58:00",
         "duration_minutes": 2,
         "duration_label": 2,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -3245,7 +3245,7 @@
         "duration_minutes": 2,
         "duration_label": 2,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "aurora_minigame_vote_rotation",
@@ -3258,8 +3258,8 @@
         "end": "2026-12-21 03:02:00",
         "duration_minutes": 2,
         "duration_label": 2,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "aurora_minigame_vote_rotation",
@@ -3664,7 +3664,7 @@
         "end": "2026-12-21 02:59:00",
         "duration_minutes": 9,
         "duration_label": 9,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -3678,8 +3678,8 @@
         "end": "2026-12-21 03:09:00",
         "duration_minutes": 9,
         "duration_label": 9,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "halloween_bossfight_audience_game",
@@ -3832,7 +3832,7 @@
         "end": "2026-12-21 02:57:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -3846,7 +3846,7 @@
         "end": "2026-12-21 02:58:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -3860,7 +3860,7 @@
         "end": "2026-12-21 02:59:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -3874,7 +3874,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -3888,7 +3888,7 @@
         "end": "2026-12-21 03:01:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -4126,8 +4126,8 @@
         "end": "2026-12-21 03:15:00",
         "duration_minutes": 15,
         "duration_label": 15,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "te_ep_1",
@@ -4294,8 +4294,8 @@
         "end": "2026-12-21 03:15:00",
         "duration_minutes": 15,
         "duration_label": 15,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "rain_darkstone_0",
@@ -4826,8 +4826,8 @@
         "end": "2026-12-21 03:25:00",
         "duration_minutes": 25,
         "duration_label": 25,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "season_21_deersummon",
@@ -5064,7 +5064,7 @@
         "end": "2026-12-21 02:57:00",
         "duration_minutes": 1,
         "duration_label": 1,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -5079,7 +5079,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "snake_coin",
@@ -5093,7 +5093,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "snake_coin",
@@ -5107,7 +5107,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "snake_coin",
@@ -5121,7 +5121,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "snake_coin",
@@ -5134,8 +5134,8 @@
         "end": "2026-12-21 03:02:00",
         "duration_minutes": 1,
         "duration_label": 1,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "snake_coin",
@@ -5457,7 +5457,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "ap18_ritual_03",
@@ -5512,7 +5512,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 6,
         "duration_label": 6,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -5526,8 +5526,8 @@
         "end": "2026-12-21 03:06:00",
         "duration_minutes": 6,
         "duration_label": 6,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "feast_teatable_rotation",
@@ -5806,7 +5806,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 7,
         "duration_label": 7,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6016,8 +6016,8 @@
         "end": "2026-12-21 03:02:00",
         "duration_minutes": 2,
         "duration_label": 2,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "wildlifepark_cycle_morning",
@@ -6087,7 +6087,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "ap18_ritual_04",
@@ -6296,7 +6296,7 @@
         "end": "2026-12-21 02:59:00",
         "duration_minutes": 59,
         "duration_label": 59,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6310,8 +6310,8 @@
         "end": "2026-12-21 03:59:00",
         "duration_minutes": 59,
         "duration_label": 59,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "quest_ap26_fetch_03",
@@ -6366,7 +6366,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 7,
         "duration_label": 7,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6548,8 +6548,8 @@
         "end": "2026-12-21 03:08:00",
         "duration_minutes": 8,
         "duration_label": 8,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "wildlifepark_cycle_not_night_hint",
@@ -6660,7 +6660,7 @@
         "end": "2026-12-21 02:57:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6674,7 +6674,7 @@
         "end": "2026-12-21 02:58:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6688,7 +6688,7 @@
         "end": "2026-12-21 02:59:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6702,7 +6702,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6716,7 +6716,7 @@
         "end": "2026-12-21 03:01:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -6926,8 +6926,8 @@
         "end": "2026-12-21 03:10:00",
         "duration_minutes": 10,
         "duration_label": 10,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "spiritshopitem_ap06unlock_ap14_fetch_04",
@@ -7080,7 +7080,7 @@
         "end": "2026-12-21 02:57:00",
         "duration_minutes": 1,
         "duration_label": 1,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -7178,7 +7178,7 @@
         "end": "2026-12-21 02:57:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -7192,7 +7192,7 @@
         "end": "2026-12-21 02:58:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -7206,7 +7206,7 @@
         "end": "2026-12-21 02:59:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -7220,7 +7220,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -7234,7 +7234,7 @@
         "end": "2026-12-21 03:01:00",
         "duration_minutes": 1440,
         "duration_label": 1440,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -7627,7 +7627,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "quest_ap19_fetch_04",
@@ -8033,7 +8033,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "ap18_ritual_05",
@@ -8088,7 +8088,7 @@
         "end": "2026-12-21 02:59:00",
         "duration_minutes": 9,
         "duration_label": 9,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -8102,8 +8102,8 @@
         "end": "2026-12-21 03:09:00",
         "duration_minutes": 9,
         "duration_label": 9,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "aurora_soundbath_session",
@@ -8466,8 +8466,8 @@
         "end": "2026-12-21 03:20:00",
         "duration_minutes": 20,
         "duration_label": 20,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "quest_ap29_fetch_07",
@@ -8578,8 +8578,8 @@
         "end": "2026-12-21 03:05:00",
         "duration_minutes": 5,
         "duration_label": 5,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "aurora_concert_countdown",
@@ -9153,7 +9153,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "elder_sanctuary_patrol",
@@ -9236,7 +9236,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 7,
         "duration_label": 7,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -9390,8 +9390,8 @@
         "end": "2026-12-21 03:03:00",
         "duration_minutes": 3,
         "duration_label": 3,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "spiritshopitem_ap06unlock_ap20_fetch_10",
@@ -9586,7 +9586,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 10,
         "duration_label": 10,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -9755,7 +9755,7 @@
         "duration_minutes": 0,
         "duration_label": 0,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "hub_clocktower",
@@ -9866,7 +9866,7 @@
         "end": "2026-12-21 02:58:00",
         "duration_minutes": 48,
         "duration_label": 48,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -9937,7 +9937,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "quest_ap31_fetch_02_painting_part8",
@@ -10188,7 +10188,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 60,
         "duration_label": 60,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -10202,8 +10202,8 @@
         "end": "2026-12-21 04:00:00",
         "duration_minutes": 60,
         "duration_label": 60,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "spiritshopitem_ap06unlock_ap11_fetch_04",
@@ -10245,7 +10245,7 @@
         "duration_minutes": 3,
         "duration_label": 3,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "wildlifepark_cycle_night",
@@ -10440,7 +10440,7 @@
         "end": "2026-12-21 03:00:00",
         "duration_minutes": 10,
         "duration_label": 10,
-        "active": true,
+        "active": false,
         "upcoming": false
       },
       {
@@ -10679,7 +10679,7 @@
         "duration_minutes": 1,
         "duration_label": 1,
         "active": false,
-        "upcoming": true
+        "upcoming": false
       },
       {
         "name": "ap18_ritual_02",
@@ -10804,8 +10804,8 @@
         "end": "2026-12-21 03:12:00",
         "duration_minutes": 12,
         "duration_label": 12,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "quest_ap31_fetch_02_painting_part4",
@@ -11462,8 +11462,8 @@
         "end": "2026-12-21 03:10:00",
         "duration_minutes": 10,
         "duration_label": 10,
-        "active": false,
-        "upcoming": true
+        "active": true,
+        "upcoming": false
       },
       {
         "name": "collectible_wallow",

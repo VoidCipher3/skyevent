@@ -5,7 +5,7 @@
       "has_recorded_diff": true,
       "recorded_at_fmt": "2026-12-21 02:56:57",
       "previous_fetched_at_fmt": "2026-12-21 02:22:26",
-      "unchanged_since_last_change": false,
+      "unchanged_since_last_change": true,
       "added": [
         {
           "name": "aurora_minigame_1",
