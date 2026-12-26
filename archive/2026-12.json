@@ -13555,6 +13555,8 @@
       "aurora_eyesofachild",
       "aurora_eyesofachild_countdown",
       "aurora_minigame_1",
+      "aurora_minigame_2",
+      "aurora_minigame_3",
       "aurora_minigame_vote_rotation",
       "aurora_orbit",
       "aurora_orbit_countdown",
@@ -13683,7 +13685,7 @@
       "mainstreet_cycle_day_B",
       "mainstreet_cycle_morning_B",
       "mainstreet_cycle_night_B",
-      "mainstreet_cycle_sunset_B",
+      "mainstreet_cycle_overcast_day_B",
       "musicshop_weekly_rotation_05",
       "nature_geyser_on",
       "personality_quiz_evergreen",
@@ -13939,7 +13941,6 @@
       "social_nature2022turtle",
       "social_prairie_cozycave",
       "social_rain_bonfirecamp",
-      "social_rain_grandmatable",
       "social_skyway_speedtube",
       "social_snowhutfire_lg",
       "social_sunset_labyrinth",
@@ -14085,7 +14086,6 @@
       "spiritshopitem_ap06unlock_fetch_night",
       "spiritshopitem_ap06unlock_fetch_rain",
       "spiritshopitem_ap06unlock_fetch_sunset",
-      "stormy_intensity_3",
       "stormy_night",
       "sunset_colosseum_firework_interval",
       "sunset_village_fishing",
@@ -14138,7 +14138,7 @@
       "wildlifepark_cycle_sunset",
       "wing_buff_conversion_period"
     ],
-    "total": 838,
-    "active_count": 596
+    "total": 824,
+    "active_count": 604
   }
 }
