@@ -14783,7 +14783,6 @@
       "aurora_exhaleinhale_wrap",
       "aurora_eyesofachild",
       "aurora_eyesofachild_countdown",
-      "aurora_minigame_4",
       "aurora_minigame_vote_rotation",
       "aurora_orbit",
       "aurora_orbit_countdown",
@@ -14857,7 +14856,6 @@
       "collectible_yawn",
       "creativehall_loop1",
       "day_boat",
-      "day_fairyring",
       "dusk_darkstone_0",
       "dusk_darkstone_1",
       "dusk_embersanctuary_on",
@@ -14895,7 +14893,6 @@
       "global_merchandise_live",
       "global_musicshop_sale",
       "global_nature_geyser",
-      "global_newyear_firework_interval",
       "global_office_open",
       "global_office_shop",
       "global_pc_launch",
@@ -14914,8 +14911,8 @@
       "hub_clocktower",
       "mainstreet_cycle_day_B",
       "mainstreet_cycle_morning_B",
-      "mainstreet_cycle_night_B",
       "mainstreet_cycle_overcast_day_B",
+      "mainstreet_cycle_sunset_B",
       "musicshop_weekly_rotation_05",
       "nature_geyser_on",
       "personality_quiz_evergreen",
@@ -15137,8 +15134,6 @@
       "quest_sunset_race",
       "quest_sunset_yeti_race",
       "quest_tgc_office_aaron",
-      "radiant_darkstone_despawn",
-      "radiant_darkstone_despawn_warning",
       "radiant_darkstone_enable",
       "radiant_darkstone_spawn",
       "rain_darkstone_0",
@@ -15314,7 +15309,6 @@
       "spiritshopitem_ap06unlock_fetch_sunset",
       "stormy_intensity_4",
       "stormy_rain",
-      "sunset_colosseum_firework_interval",
       "sunset_village_fishing",
       "sunset_village_spell_shop",
       "survey_season_32_end",
@@ -15365,7 +15359,7 @@
       "wildlifepark_cycle_sunset",
       "wing_buff_conversion_period"
     ],
-    "total": 830,
-    "active_count": 600
+    "total": 820,
+    "active_count": 603
   }
 }
