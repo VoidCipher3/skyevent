@@ -411,24 +411,32 @@ function loadSubtitleForLang(row, langCode) {
   const subtitleBaseUrl = row.subtitle_url || row.subtitle_base;
 
   if (subtitleBaseUrl && row.has_translations) {
-    const finalSubUrl = buildSubtitleUrl(subtitleBaseUrl, langCode);
-    const proxyUrl = `${SUBTITLE_PROXY_ENDPOINT}?url=${encodeURIComponent(finalSubUrl)}`;
-    fetch(proxyUrl)
-      .then(r => { if (!r.ok) throw new Error("subtitle proxy failed"); return r.text(); })
-      .then(vttText => {
+    const fetchSubtitle = (lang) => {
+      const subUrl = buildSubtitleUrl(subtitleBaseUrl, lang);
+      return fetch(`${SUBTITLE_PROXY_ENDPOINT}?url=${encodeURIComponent(subUrl)}`)
+        .then(r => { if (!r.ok) throw new Error("subtitle proxy failed"); return r.text(); })
+        .then(vttText => ({ vttText, lang }));
+    };
+    // 官方有些影片標示有翻譯，實際卻缺某些語言的檔案 → 退回英文字幕
+    fetchSubtitle(langCode)
+      .catch(e => {
+        if (langCode === "en" || requestId !== subtitleRequestId) throw e;
+        return fetchSubtitle("en");
+      })
+      .then(({ vttText, lang }) => {
         if (requestId !== subtitleRequestId) return;
         const blob = new Blob([vttText], { type: "text/vtt" });
         const track = document.createElement("track");
         track.kind = "subtitles";
-        track.label = T.videoLangLabels[langCode] || langCode;
-        track.srclang = langCode;
+        track.label = T.videoLangLabels[lang] || lang;
+        track.srclang = lang;
         track.src = URL.createObjectURL(blob);
         track.default = true;
         video.appendChild(track);
       })
       .catch(() => {
         if (requestId !== subtitleRequestId) return;
-        showSubtitleLinkFallback(subtitleBaseUrl, T.subtitleProxyFail);
+        showSubtitleLinkFallback(buildSubtitleUrl(subtitleBaseUrl, "en"), T.subtitleProxyFail);
       });
   } else if (subtitleBaseUrl) {
     showSubtitleLinkFallback(subtitleBaseUrl, T.subtitleNoTranslation);
