@@ -40,7 +40,7 @@ const UI = {
     refreshPlaceholder: "輸入密碼立即刷新…", refreshButton: "立即刷新",
     refreshTriggering: "觸發中…", refreshSuccess: "已觸發，約 1 分鐘後重新整理頁面即可看到最新資料。",
     refreshWrongPassword: "密碼錯誤。", refreshTooSoon: (s) => `太頻繁了，請 ${s} 秒後再試。`,
-    refreshError: "觸發失敗，請稍後再試。", refreshNotConfigured: "尚未設定刷新服務。",longTerm: "長期", openSubtitleInNewTab:"在新分頁中開啟字幕"
+    refreshError: "觸發失敗，請稍後再試。", refreshNotConfigured: "尚未設定刷新服務。",longTerm: "長期", openSubtitleInNewTab:"在新分頁中開啟字幕",subtitleNoTranslation: "本影片暫時不提供同步字幕，請自行前往下載，或是本影片不支援字幕。"
   },
   cn: {
     title: "光遇 活动 / 影片 数据", hint: "数据每 30 分钟自动拉取一次，也可以在下方输入密码立即刷新。",
@@ -73,7 +73,7 @@ const UI = {
     refreshPlaceholder: "输入密码立即刷新…", refreshButton: "立即刷新",
     refreshTriggering: "触发中…", refreshSuccess: "已触发，约 1 分钟后重新整理页面即可看到最新数据。",
     refreshWrongPassword: "密码错误。", refreshTooSoon: (s) => `太频繁了，请 ${s} 秒后再试。`,
-    refreshError: "触发失败，请稍后再试。", refreshNotConfigured: "尚未设定刷新服务。",longTerm: "长期", openSubtitleInNewTab:"在新分页中开启字幕"
+    refreshError: "触发失败，请稍后再试。", refreshNotConfigured: "尚未设定刷新服务。",longTerm: "长期", openSubtitleInNewTab:"在新分页中开启字幕",subtitleNoTranslation: "本影片暂时不提供同步字幕，请自行前往下载，或是本影片不支持字幕。"
   },
   en: {
     title: "Sky: CotL — Events & Videos", hint: "Data refreshes automatically every 30 minutes, or enter the password below to refresh immediately.",
@@ -106,7 +106,7 @@ const UI = {
     refreshPlaceholder: "Enter password to refresh now…", refreshButton: "Refresh now",
     refreshTriggering: "Triggering…", refreshSuccess: "Triggered — reload this page in about a minute to see the new data.",
     refreshWrongPassword: "Wrong password.", refreshTooSoon: (s) => `Too soon, try again in ${s}s.`,
-    refreshError: "Failed to trigger, please try again later.", refreshNotConfigured: "Refresh service not configured yet.",longTerm: "Long term", openSubtitleInNewTab:"open subtitle in a new tab"
+    refreshError: "Failed to trigger, please try again later.", refreshNotConfigured: "Refresh service not configured yet.",longTerm: "Long term", openSubtitleInNewTab:"open subtitle in a new tab", subtitleNoTranslation: "This video does not provide synchronized subtitles. Please open the subtitle file manually, or subtitles are unavailable."
   },
 };
 
@@ -431,7 +431,7 @@ function loadSubtitleForLang(row, langCode) {
         showSubtitleLinkFallback(subtitleBaseUrl, T.subtitleProxyFail);
       });
   } else if (subtitleBaseUrl) {
-    showSubtitleLinkFallback(subtitleBaseUrl, T.subtitleNoTraslation);
+    showSubtitleLinkFallback(subtitleBaseUrl, T.subtitleNoTranslation);
   }
 }
 
@@ -476,6 +476,7 @@ function showSubtitleLinkFallback(finalSubUrl, hintText) {
   link.rel = "noopener";
   link.textContent = T.openSubtitleInNewTab || "開啟字幕";
   link.style.textDecoration = "underline";
+  link.style.color = "inherit";
   hintEl.appendChild(label);
   hintEl.appendChild(link);
 }
