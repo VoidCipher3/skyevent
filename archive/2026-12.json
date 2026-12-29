@@ -15529,7 +15529,6 @@
       "mainstreet_cycle_morning_B",
       "mainstreet_cycle_night_B",
       "mainstreet_cycle_overcast_day_B",
-      "mainstreet_cycle_sunset_B",
       "musicshop_weekly_rotation_05",
       "nature_geyser_on",
       "night_quest",
@@ -15767,6 +15766,9 @@
       "season_a_night_candles2",
       "skyfest_fireworks_show",
       "skyfest_fireworks_show_act1",
+      "skyfest_fireworks_show_act2",
+      "skyfest_fireworks_show_act3",
+      "skyfest_fireworks_show_act4",
       "skyfest_fireworks_show_medpad",
       "skyfest_parade",
       "skyfest_poolparty",
@@ -15780,6 +15782,7 @@
       "social_feed_prompt_wonderland_welcome",
       "social_prairie_cozycave",
       "social_rain_bonfirecamp",
+      "social_rain_grandmatable",
       "social_skyway_speedtube",
       "social_snowhutfire_lg",
       "social_sunset_labyrinth",
@@ -15976,7 +15979,7 @@
       "wildlifepark_cycle_sunset",
       "wing_buff_conversion_period"
     ],
-    "total": 811,
-    "active_count": 596
+    "total": 828,
+    "active_count": 598
   }
 }
