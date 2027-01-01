@@ -30,8 +30,6 @@
       "aurora_exhaleinhale_wrap",
       "aurora_eyesofachild",
       "aurora_eyesofachild_countdown",
-      "aurora_minigame_3",
-      "aurora_minigame_4",
       "aurora_minigame_vote_rotation",
       "aurora_orbit",
       "aurora_orbit_countdown",
@@ -138,6 +136,9 @@
       "feast_toyvendorforever",
       "fetch_manta_fertilizer_01",
       "fireworks_show_act1",
+      "fireworks_show_act2",
+      "fireworks_show_act3",
+      "fireworks_show_act4",
       "fireworks_show_medpad",
       "gen_shop_daily_reset",
       "gen_shop_monthly_reset",
@@ -177,12 +178,11 @@
       "global_weekly_reset_time_mon",
       "global_wing_none",
       "halloween_bossfight_audience_game",
-      "halloween_bossfight_audience_timer",
       "hub_clocktower",
       "mainstreet_cycle_day_B",
       "mainstreet_cycle_morning_B",
       "mainstreet_cycle_night_B",
-      "mainstreet_cycle_sunset_B",
+      "mainstreet_cycle_overcast_day_B",
       "musicshop_weekly_rotation_01",
       "musicshop_weekly_rotation_05",
       "nature_geyser_on",
@@ -441,6 +441,7 @@
       "social_feed_prompt_wonderland_welcome",
       "social_prairie_cozycave",
       "social_rain_bonfirecamp",
+      "social_rain_grandmatable",
       "social_skyway_speedtube",
       "social_snowhutfire_lg",
       "social_snowhutfire_sm",
@@ -639,7 +640,7 @@
       "wildlifepark_cycle_sunset",
       "wing_buff_conversion_period"
     ],
-    "total": 940,
-    "active_count": 598
+    "total": 950,
+    "active_count": 613
   }
 }
