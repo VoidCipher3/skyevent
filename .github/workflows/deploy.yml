@@ -59,3 +59,13 @@ jobs:
           git diff --cached --quiet || git commit -m "chore: update archive & data $(TZ='Asia/Taipei' date +%Y-%m-%dT%H:%M:%S%z)"
           git pull --rebase --autostash
           git push
+      - name: Notify Discord on failure
+        if: failure()
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: |
+          jq -n --arg msg "❌ $GITHUB_REPOSITORY / $GITHUB_WORKFLOW 失敗
+          $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            '{content: $msg, allowed_mentions: {parse: []}}' |
+          curl -fsS -H "Content-Type: application/json" \
+            --data-binary @- "$DISCORD_WEBHOOK"
