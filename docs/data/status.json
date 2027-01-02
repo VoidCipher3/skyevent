@@ -2,10 +2,10 @@
   "ready": true,
   "snapshots": {
     "event_schedule": {
-      "fetched_at_fmt": "2027-01-03 02:00:40"
+      "fetched_at_fmt": "2027-01-03 02:30:38"
     },
     "video_defs": {
-      "fetched_at_fmt": "2027-01-03 02:00:40"
+      "fetched_at_fmt": "2027-01-03 02:30:38"
     }
   }
 }
